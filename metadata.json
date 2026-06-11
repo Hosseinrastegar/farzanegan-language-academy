@@ -1,0 +1,8 @@
+{
+  "name": "آکادمی زبان انگلیسی فرزانگان مشهد",
+  "description": "پلتفرم آموزشی و رزرو کلاس‌های زبان انگلیسی تحت نظر استاد دانشگاه آزاد مشهد",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
